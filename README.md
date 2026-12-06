@@ -9,7 +9,7 @@
 ---
 
 ## 🏫 Current
-- 🎓 Research Professor @ Jeju National University
+- 🎓 Researcher & Instructor @ Jeju National University
 - 🔬 Research Interests: Computer Engineering, IT·CT Convergence
 
 ## 💼 Career Highlights
