@@ -45,6 +45,8 @@ I love solving real-world problems with data and technology, connecting people a
 | 2010 – 2017 | AR Tourism Content Systems | MOTIE · KIAT |
 | 2006 – 2011 | Intelligent Middleware for U-Jeju | KOTEF |
 
+📂 Details: [projects/](projects/)
+
 ---
 
 ## 🌐 Connect
