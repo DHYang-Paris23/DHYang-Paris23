@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Period** | 2022 · 2023 · 2024 (summers) |
+| **Period** | 2022 – 2026 |
 | **Funder** | MSIT · NIA |
 | **Role** | Research Professor / Co-researcher / Principal Researcher |
 | **Host** | Jeju National University |

@@ -1,4 +1,4 @@
-# SW-Centered University (JNU)
+# National Program for Excellence in SW (SW-Oriented University) – JNU
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@
 | **Host** | Jeju National University |
 
 ## Overview
-National program to transform JNU into a software-centered university: SW major, convergence education, industry collaboration and value spreading.
+National program to transform JNU into a software-oriented university: SW major, convergence education, industry collaboration and value spreading.
 
 ## My Role
 - Program planning, organization setup and annual result reports
