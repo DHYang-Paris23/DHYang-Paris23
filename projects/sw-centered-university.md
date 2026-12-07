@@ -1,4 +1,4 @@
-# National Program for Excellence in SW (SW-Oriented University) – JNU
+# National Program of Excellence in Software – JNU
 
 | | |
 |---|---|
